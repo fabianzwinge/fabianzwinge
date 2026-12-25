@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1D4ED8&height=200&section=header&text=Fabian%20Zwinge&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=Software%20Engineering%20%7C%20AI%20and%20Data%20Systems&descSize=20&descAlignY=55" width="100%" alt="Fabian Joel Zwinge" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,100:1D4ED8&height=180&section=header&text=Fabian%20Joel%20Zwinge&fontSize=60&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Fabian Joel Zwinge" />
 </p>
 
 <p align="center">
